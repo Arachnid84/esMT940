@@ -1,4 +1,6 @@
 # About Extreme Solutions MT940 Parser
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FArachnid84%2FesMT940.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FArachnid84%2FesMT940?ref=badge_shield)
+
 Developed as basic need for a different project which required an easy and simple to use MT940 parser which should work well with multiple banks in the SEPA zone. The package has been compiled and tested for use within 
 Microsoft Visual Studio 2022 as well as tested in a near production ready internal application for CRM, Accounting and Sales pipeline.
 
@@ -56,3 +58,6 @@ The transactions contain the following values as collection within the statement
 - String: TrnBankReference: Bank reference. Returns empty if not provided
 - String: TrnSuppDetails: Supplementary details on transaction if provided. Returns empty if not provided
 - String: TrnDescription: Description of the transaction as printed on the actual statement. Returns empty if not provided
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FArachnid84%2FesMT940.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FArachnid84%2FesMT940?ref=badge_large)
